@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>集成处理系统 · 综合素质评价材料集成工具</title>
+  <meta name="description" content="集成处理系统是一款完全免费的 Windows 本地工具，支持校平台活动记录筛选、批量生成个性化 Word 文档与活动时长统计。全程离线，数据不出本机。">
+  <meta name="keywords" content="集成处理系统,综合素质评价,校平台,材料生成,Word批量生成,活动时长统计">
+  <meta name="theme-color" content="#0B1220">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="集成处理系统 · 综合素质评价材料集成工具">
+  <meta property="og:description" content="导入校平台 Excel，批量生成个性化 Word 材料，统计各类活动时长。免费、本地、离线。">
+  <meta property="og:image" content="assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/logo.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="集成处理系统 首页">
+        <img class="brand-logo" src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <strong>集成处理系统</strong>
+          <small>综合素质评价 · 材料集成工具</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#features">功能特性</a>
+        <a href="#workflow">使用流程</a>
+        <a href="#download">下载</a>
+        <a href="#faq">常见问题</a>
+        <a href="#about">关于</a>
+        <a class="nav-channel" href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link title="在新窗口打开 QQ 频道">
+          QQ 频道
+          <svg class="ext-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 16 16 8M10 8h6v6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="nav-download-mobile" href="#download">下载最新版</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="nav-status"><i aria-hidden="true"></i><span data-version>V-2.0</span> 已发布</span>
+        <a class="btn btn-primary btn-sm nav-cta" href="#download">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          下载
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill reveal">
+            <span class="pill-dot" aria-hidden="true"></span>
+            单机离线 · 公益免费 · Windows
+          </span>
+
+          <h1 class="reveal" style="--delay:.06s">
+            <span class="h1-line">把校平台的材料，</span>
+            <span class="h1-line text-gradient">一次整理好。</span>
+          </h1>
+
+          <p class="hero-lead reveal" style="--delay:.12s">
+            集成处理系统是一款为“综合素质评价”材料整理而做的 Windows 本地工具：
+            导入校平台导出的 Excel，自动筛选活动记录，批量生成个性化 Word 文档，并统计各类活动时长。
+            全程离线，数据只留在你自己的电脑里。
+          </p>
+
+          <div class="hero-actions reveal" style="--delay:.18s">
+            <a class="btn btn-primary btn-lg" href="#download" data-download-btn>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              下载最新版
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#workflow">
+              查看使用流程
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero-meta reveal" style="--delay:.24s">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              无需注册
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              不上传数据
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              永久免费
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay:.2s">
+          <div class="app-window" aria-hidden="true">
+            <div class="app-titlebar">
+              <span class="traffic"><i></i><i></i><i></i></span>
+              <span class="app-title">集成处理系统</span>
+              <span class="app-titlebar-spacer"></span>
+            </div>
+            <div class="app-menu">
+              <span class="app-menu-item">设置</span>
+              <span class="app-menu-grow"></span>
+              <span class="app-menu-item">返回主菜单</span>
+            </div>
+            <div class="app-body">
+              <p class="app-heading">请选择需要年级<br>进入对应文件处理系统</p>
+              <div class="app-buttons">
+                <span class="app-btn">高一</span>
+                <span class="app-btn">高二</span>
+                <span class="app-btn">高三</span>
+                <span class="app-btn app-btn-quit">退出</span>
+              </div>
+              <p class="app-footnote">本软件仅适用于辅助完成校平台填写 · 严禁商业用途</p>
+            </div>
+            <div class="app-statusbar">
+              <span>By-Sinc</span>
+              <span class="app-menu-grow"></span>
+              <span>版本 <span data-version>V-2.0</span></span>
+            </div>
+          </div>
+
+          <div class="float-card float-doc" aria-hidden="true">
+            <div class="float-icon float-icon-excel">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5M9 13l6 5m0-5-6 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="float-body">
+              <strong>需要的材料.xlsx</strong>
+              <span><i class="mini-dot"></i> 已整理 24 条活动记录</span>
+            </div>
+          </div>
+
+          <div class="float-card float-stat" aria-hidden="true">
+            <span class="float-stat-label">材料生成完成</span>
+            <strong class="float-stat-value">24 <small>份 Word</small></strong>
+            <div class="float-bars"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:82%"></i><i style="height:100%"></i><i style="height:74%"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <strong>3</strong>
+            <span>个年级独立入口<em>高一 · 高二 · 高三</em></span>
+          </div>
+          <div class="hero-stat">
+            <strong>7</strong>
+            <span>类活动时长统计<em>劳动 · 班会 · 党团活动等</em></span>
+          </div>
+          <div class="hero-stat">
+            <strong>100<small>%</small></strong>
+            <span>本地离线处理<em>不上传文件与 UUID</em></span>
+          </div>
+          <div class="hero-stat">
+            <strong>0<small>元</small></strong>
+            <span>永久免费使用<em>无广告 · 无内购</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 痛点 / 功能 -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FEATURES</span>
+          <h2>重复的复制粘贴，<br class="br-mobile">交给程序去做。</h2>
+          <p class="section-lead">
+            逐条复制活动信息、反复打开模板改占位符、手动加总课时——这些最耗时间的环节，
+            集成处理系统都用一次导入、一次生成来完成。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>自动筛选活动记录</h3>
+            <p>识别校平台导出的表格结构，先拆开纵向合并单元格，再按“填写年段”筛选出本年级需要填写的记录，剔除无关条目。</p>
+          </article>
+
+          <article class="feature-card reveal" style="--delay:.06s">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>批量生成 Word 文档</h3>
+            <p>读取“材料.docx”中的 time、project、activity、content 占位符，为每条活动记录生成一份独立文档，不再逐条复制。</p>
+          </article>
+
+          <article class="feature-card reveal" style="--delay:.12s">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10m5 10V4m5 16v-7m5 7V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>活动时长一键统计</h3>
+            <p>按主题班会、集体活动、日常生活劳动、服务性劳动、生产劳动等类型汇总“活动课时/小时”，哪类还没填一目了然。</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="16" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="m20.4 18.4 2 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>三步完成，路径清晰</h3>
+            <p>主界面按年级分区：导入 Excel → 生成“需要的材料.xlsx” → 填写感悟后生成 Word，每一步都有明确提示。</p>
+          </article>
+
+          <article class="feature-card reveal" style="--delay:.06s">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>纯本地，完全离线</h3>
+            <p>单机运行，不连接网络、不上传 Excel 与生成文档，仅在本机读取 machine_id 作为程序标识，不涉及联网回传。</p>
+          </article>
+
+          <article class="feature-card reveal" style="--delay:.12s">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.6 12 20 12 20Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>公益开发，永久免费</h3>
+            <p>个人公益性质开发，无广告、无会员、无内购；也严禁任何人将本软件用于商业牟利或二次分发。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 使用流程 -->
+    <section class="section workflow" id="workflow">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">WORKFLOW</span>
+            <h2>三步，从表格到材料。</h2>
+          </div>
+          <p class="section-lead">
+            开始前请把校平台导出的 Excel、模板“材料.docx”与主程序放在同一个文件夹。
+            所有读写都使用相对路径，这一步能避免绝大多数“文件找不到”的问题。
+          </p>
+        </div>
+
+        <ol class="step-grid">
+          <li class="step-card reveal">
+            <span class="step-num">01</span>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 12h8M8 15.5h8M8 19h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>导入校平台 Excel</h3>
+            <p>选择年级进入对应系统，输入文件名（不含 <code>.xlsx</code> 后缀）。程序会拆分合并单元格、筛选记录，并生成“需要的材料.xlsx”。</p>
+            <p class="step-tip"><strong>提示</strong>仅支持 .xlsx；导入前请关闭 Excel 中已打开的同名文件。</p>
+          </li>
+
+          <li class="step-card reveal" style="--delay:.08s">
+            <span class="step-num">02</span>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m13.5 6.5 4 4" stroke="currentColor" stroke-width="1.7"/></svg>
+            </div>
+            <h3>填写感悟内容</h3>
+            <p>在弹出的表格中，逐条填写 content 列。程序会同步给出“请分别生成关于…的感悟”提示文本，可直接复制到 AI 工具辅助起草。</p>
+            <p class="step-tip"><strong>提示</strong>填写完成后务必保存并关闭表格，再进入下一步生成。</p>
+          </li>
+
+          <li class="step-card reveal" style="--delay:.16s">
+            <span class="step-num">03</span>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 4v5h5M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>生成 Word 文档</h3>
+            <p>确认已填写完成后点击生成，程序按模板替换占位符，把独立文档保存在当前文件夹，并自动打开目录查看结果。</p>
+            <p class="step-tip"><strong>提示</strong>生成前先备份原始文件，且不要重复点击生成按钮。</p>
+          </li>
+        </ol>
+
+        <div class="workflow-note reveal">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16.4" r="1" fill="currentColor"/></svg>
+          <p><strong>文件要放在一起。</strong>主程序、<code>集成处理系统/材料.docx</code> 与待处理 Excel 应位于同一目录；图标文件缺失不影响主要功能。若程序无响应，请重启后再试。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 下载 -->
+    <section class="section download" id="download">
+      <div class="download-bg" aria-hidden="true">
+        <div class="download-grid"></div>
+        <div class="download-glow"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-head light">
+          <span class="eyebrow">DOWNLOAD</span>
+          <h2>下载集成处理系统</h2>
+          <p class="section-lead">
+            当前版本 <span data-version>V-2.0</span> · Windows 桌面版。安装包上线后，下载按钮将直接在下方开放。
+          </p>
+        </div>
+
+        <div class="dl-grid">
+          <div class="dl-card reveal">
+            <div class="dl-card-head">
+              <img class="dl-logo" src="assets/img/logo.svg" alt="" width="56" height="56">
+              <div class="dl-title">
+                <h3>集成处理系统 <span class="dl-version" data-version>V-2.0</span></h3>
+                <p>综合素质评价材料集成工具 · By-Sinc_33</p>
+              </div>
+              <span class="status-pill status-pending" data-download-status>
+                <i aria-hidden="true"></i>通道预留中
+              </span>
+            </div>
+
+            <dl class="dl-meta">
+              <div><dt>当前版本</dt><dd data-version>V-2.0</dd></div>
+              <div><dt>更新日期</dt><dd data-release>待公布</dd></div>
+              <div><dt>安装包大小</dt><dd data-size>以实际为准</dd></div>
+              <div><dt>运行平台</dt><dd>Windows 10 / 11</dd></div>
+            </dl>
+
+            <div class="dl-actions">
+              <a class="btn btn-primary btn-lg btn-download" href="#download" data-download-btn aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-download-label>下载安装包</span>
+              </a>
+              <a class="btn btn-outline-light btn-lg btn-channel" href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6c0 4.2-3.6 7.6-8 7.6-1 0-2-.2-2.9-.5L4 20l1.2-3.4A7.3 7.3 0 0 1 4 11.6C4 7.4 7.6 4 12 4s8 3.4 8 7.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 11.5h.01M12 11.5h.01M15 11.5h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                QQ 频道
+              </a>
+              <button class="btn btn-outline-light btn-lg" type="button" data-modal-open="changelog">
+                查看更新日志
+              </button>
+            </div>
+
+            <div class="extract-code">
+              <span class="extract-code-label">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="15" r="1.1" fill="currentColor"/></svg>
+                网盘提取码
+              </span>
+              <code class="extract-code-value" data-extract-code>dq76</code>
+              <button class="extract-code-copy" type="button" data-copy-code>复制</button>
+              <p class="extract-code-hint">网盘分享时使用，点击右侧按钮可复制。</p>
+            </div>
+
+            <p class="dl-note" data-download-note>
+              下载接口已预留：安装包开放后，此按钮将直接提供文件；最新链接以 QQ 频道通知为准。
+            </p>
+
+            <div class="dl-checksum" data-checksum hidden>
+              <span>SHA-256</span>
+              <code data-checksum-value>—</code>
+            </div>
+
+            <div class="dl-security">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>文件仅由开发者本人发布，请勿从陌生第三方渠道下载。</span>
+            </div>
+          </div>
+
+          <aside class="dl-side reveal" style="--delay:.1s">
+            <h3>安装与使用</h3>
+            <ol class="install-steps">
+              <li>
+                <span class="install-num">1</span>
+                <div>
+                  <strong>下载并完整解压</strong>
+                  <p>将压缩包解压到有写入权限的文件夹，建议在 D 盘新建独立目录。</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-num">2</span>
+                <div>
+                  <strong>保留素材文件夹</strong>
+                  <p>不要单独移动主程序，<code>集成处理系统</code> 文件夹内的模板与图标需一并保留。</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-num">3</span>
+                <div>
+                  <strong>双击主程序运行</strong>
+                  <p>首次运行若出现 SmartScreen 提示，确认来源可信后选择“更多信息 → 仍要运行”。</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="requirements">
+              <h4>运行环境</h4>
+              <ul>
+                <li>Windows 10 / 11</li>
+                <li>已安装 Microsoft Excel（用于打开生成的表格）</li>
+                <li>程序所在目录需有写入权限</li>
+                <li>无需联网即可使用</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>开始之前，你可能想知道。</h2>
+          <p class="section-lead">如果下面没有你的问题，欢迎直接发邮件给开发者，附上报错截图和操作步骤会更快定位。</p>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>
+              <span>这款软件收费吗？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>完全免费。软件由个人公益开发，不存在付费、内购、广告或“高级版”。如果在任何渠道被要求付费，请通过邮箱向开发者反馈。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>会上传我的学生数据吗？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>不会。程序是本地单机工具，不连接互联网，也不会上传 Excel、Word 或 UUID。它只在本机读取 machine_id 作为程序标识。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>支持 .xls 格式的文件吗？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>不支持。请用 Excel 将文件另存为 <code>.xlsx</code>，并确认它仍是校平台导出的原始结构，不要手动增删表头。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>下载提取码是多少？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>网盘分享的提取码为 <code data-extract-code>dq76</code>。下载页提示输入提取码时填写即可；如果提示失效，请到 <a href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>QQ 频道</a>或发邮件确认最新链接。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>为什么文件必须与程序同目录？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>程序通过相对路径读取 Excel、模板和图标。把待处理文件、<code>材料.docx</code> 与主程序放在同一目录，才能避免“文件找不到”的报错。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>提示“已保护你的电脑”怎么办？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>这是未签名程序的常见提示。请先确认文件来源可信，再点击“更多信息 → 仍要运行”。如不放心，可先发邮件向开发者核实文件校验值。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>生成的 Word 是空的怎么办？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>检查模板 <code>材料.docx</code> 是否包含 time、project、activity、content 四个占位符，以及“需要的材料.xlsx”的 content 列是否已填写并保存。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>遇到 BUG 或想提建议，怎么联系？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>发邮件至 <a href="mailto:gyqx-33@qq.com">gyqx-33@qq.com</a>，并附上程序版本、操作步骤、报错截图，以及程序目录下 <code>logs/app.log</code> 中的日志片段。也可以加入 <a href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>QQ 频道</a>直接反馈。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>在哪里获取更新和使用帮助？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>欢迎加入 <a href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>集成处理系统 QQ 频道</a>，获取安装包开放通知、版本更新与使用答疑；也可以发邮件至 <a href="mailto:gyqx-33@qq.com">gyqx-33@qq.com</a>。</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>可以打包进自己的项目分发吗？</span>
+              <i class="faq-plus" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-body">
+              <p>不可以。软件严禁用于商业用途、牟利行为或二次分发，也严禁用于伪造、篡改综合素质评价等违规用途。</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 免责声明 -->
+    <section class="section notice" id="disclaimer">
+      <div class="container">
+        <div class="notice-panel">
+          <div class="notice-copy">
+            <span class="eyebrow">NOTICE</span>
+            <h2>使用前，请先了解这些约定。</h2>
+            <p>
+              集成处理系统按“原样”提供，仅用于辅助整理校平台材料。请在操作前自行备份原始文件，
+              并确保所处理的数据来源合法、使用合规。
+            </p>
+            <div class="notice-actions">
+              <button class="btn btn-dark" type="button" data-modal-open="disclaimer">
+                阅读完整免责声明
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <a class="btn btn-text" href="mailto:gyqx-33@qq.com">联系开发者</a>
+            </div>
+          </div>
+
+          <ul class="notice-list">
+            <li>
+              <span class="notice-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>本地运行</strong><p>不主动上传、收集或向第三方传输任何数据。</p></div>
+            </li>
+            <li>
+              <span class="notice-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h5l2 2h5a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 13h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <div><strong>自行备份</strong><p>操作前备份原始 Excel、Word 与生成文件，避免误操作造成丢失。</p></div>
+            </li>
+            <li>
+              <span class="notice-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="m6 6 12 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <div><strong>禁止商用</strong><p>不得用于商业用途、牟利、二次分发或篡改评价信息。</p></div>
+            </li>
+            <li>
+              <span class="notice-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="18.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <div><strong>风险自担</strong><p>软件按“原样”提供，使用风险由使用者自行承担。</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-panel">
+          <div class="about-main">
+            <span class="eyebrow">ABOUT</span>
+            <h2>一个为同学省点时间的<br>公益小工具。</h2>
+            <p>
+              集成处理系统由 <strong>Sinc_33</strong> 个人开发并维护，用于辅助完成校平台“综合素质评价”的材料整理。
+              它不隶属于任何学校或教育平台，也不代表任何官方立场。
+            </p>
+            <p>
+              软件完全免费，接受 Bug 反馈与使用建议。如果你在整理材料时也遇到过重复劳动的烦恼，
+              希望它能帮你把时间留给更重要的事。
+            </p>
+            <div class="about-tags">
+              <span>公益项目</span>
+              <span>个人开发</span>
+              <span>持续维护</span>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-head">
+              <img src="assets/img/logo.svg" alt="" width="44" height="44">
+              <div>
+                <strong>集成处理系统</strong>
+                <span>版本 <span data-version>V-2.0</span> · <span data-version-tag>Version-2.0</span></span>
+              </div>
+            </div>
+            <dl class="about-list">
+              <div><dt>开发者</dt><dd>Sinc_33</dd></div>
+              <div><dt>反馈邮箱</dt><dd><a href="mailto:gyqx-33@qq.com">gyqx-33@qq.com</a></dd></div>
+              <div><dt>QQ 频道</dt><dd><a href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>加入频道</a></dd></div>
+              <div><dt>软件性质</dt><dd>免费 · 非商业性辅助工具</dd></div>
+              <div><dt>更新方式</dt><dd>本页下载区 / QQ 频道</dd></div>
+            </dl>
+            <button class="about-copy" type="button" data-copy-email>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              复制邮箱地址
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 CTA -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-text">
+            <h2>有问题、有建议，或者想先拿到安装包？</h2>
+            <p>加入 QQ 频道，或直接发邮件给开发者。安装包开放通知、版本更新与使用帮助都会在频道里同步。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light btn-lg" href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6c0 4.2-3.6 7.6-8 7.6-1 0-2-.2-2.9-.5L4 20l1.2-3.4A7.3 7.3 0 0 1 4 11.6C4 7.4 7.6 4 12 4s8 3.4 8 7.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 11.5h.01M12 11.5h.01M15 11.5h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              加入 QQ 频道
+            </a>
+            <a class="btn btn-ghost-light btn-lg" href="mailto:gyqx-33@qq.com">发送邮件</a>
+            <button class="btn btn-ghost-light btn-lg" type="button" data-copy-email>复制邮箱</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="返回顶部">
+            <img class="brand-logo" src="assets/img/logo.svg" alt="" width="38" height="38">
+            <span class="brand-text"><strong>集成处理系统</strong><small>综合素质评价 · 材料集成工具</small></span>
+          </a>
+          <p>把重复的表格整理工作交给程序，<br>把时间留给真正重要的事。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <div>
+            <h3>产品</h3>
+            <a href="#features">功能特性</a>
+            <a href="#workflow">使用流程</a>
+            <a href="#download">下载与安装</a>
+          </div>
+          <div>
+            <h3>支持</h3>
+            <a href="#faq">常见问题</a>
+            <a href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>QQ 频道</a>
+            <a href="#disclaimer">免责声明</a>
+            <a href="mailto:gyqx-33@qq.com">问题反馈</a>
+          </div>
+          <div>
+            <h3>关于</h3>
+            <a href="#about">开发者</a>
+            <a href="#download" data-modal-open="changelog">更新日志</a>
+            <a href="mailto:gyqx-33@qq.com">联系方式</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> 集成处理系统 · By-Sinc_33. 保留所有权利。</p>
+        <p class="footer-note">本软件为个人开发的非商业性辅助工具，与任何学校或教育平台无隶属关系。请遵守学校规定与相关法律法规。</p>
+        <a class="back-top" href="#top" aria-label="回到顶部">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 统一样式的弹层：下载提示 -->
+  <div class="modal" id="modal-download" role="dialog" aria-modal="true" aria-labelledby="modalDownloadTitle" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-modal-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-icon modal-icon-amber">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2 id="modalDownloadTitle">下载通道正在准备中</h2>
+      <p class="modal-text">
+        当前安装包尚未开放下载，通道已经预留。上线后本页的下载按钮会直接提供文件，无需重新寻找入口。
+      </p>
+      <p class="modal-text">
+        如果安装包通过网盘分享，请在下载页填写提取码：
+      </p>
+
+      <div class="extract-code extract-code--light">
+        <span class="extract-code-label">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="15" r="1.1" fill="currentColor"/></svg>
+          网盘提取码
+        </span>
+        <code class="extract-code-value" data-extract-code>dq76</code>
+        <button class="extract-code-copy" type="button" data-copy-code>复制</button>
+        <p class="extract-code-hint">如提示提取码失效，请到 QQ 频道或发邮件确认最新链接。</p>
+      </div>
+
+      <p class="modal-text">
+        也可以加入 QQ 频道，第一时间收到开放通知、版本更新与使用帮助；或发邮件联系开发者：
+      </p>
+      <div class="modal-email">
+        <a href="mailto:gyqx-33@qq.com">gyqx-33@qq.com</a>
+        <button type="button" class="copy-chip" data-copy-email>复制</button>
+      </div>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="https://pd.qq.com/s/17kjogy4k" target="_blank" rel="noopener noreferrer" data-qq-link>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6c0 4.2-3.6 7.6-8 7.6-1 0-2-.2-2.9-.5L4 20l1.2-3.4A7.3 7.3 0 0 1 4 11.6C4 7.4 7.6 4 12 4s8 3.4 8 7.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 11.5h.01M12 11.5h.01M15 11.5h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          加入 QQ 频道
+        </a>
+        <a class="btn btn-text" href="mailto:gyqx-33@qq.com?subject=咨询集成处理系统下载">发送邮件</a>
+        <button class="btn btn-text" type="button" data-modal-close>稍后再说</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 更新日志 -->
+  <div class="modal" id="modal-changelog" role="dialog" aria-modal="true" aria-labelledby="modalChangelogTitle" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel modal-panel-wide">
+      <button class="modal-close" type="button" data-modal-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <span class="eyebrow">CHANGELOG</span>
+      <h2 id="modalChangelogTitle">更新日志</h2>
+      <div class="changelog">
+        <div class="changelog-item">
+          <div class="changelog-head">
+            <strong><span data-version>V-2.0</span></strong>
+            <span class="changelog-date">当前版本</span>
+          </div>
+          <ul>
+            <li>新增完整免责声明，首次启动需确认后使用。</li>
+            <li>新增系统日志，运行记录写入 <code>logs/app.log</code>，便于排查问题。</li>
+            <li>设置页新增背景颜色与窗口透明度调节。</li>
+            <li>支持高一、高二、高三三套独立的筛选规则与入口。</li>
+            <li>自动拆分纵向合并单元格，兼容新学期校平台导出表格。</li>
+            <li>批量生成 Word 材料，新增七类活动时长统计。</li>
+          </ul>
+        </div>
+        <div class="changelog-item changelog-muted">
+          <div class="changelog-head">
+            <strong>V-1.9.4</strong>
+            <span class="changelog-date">历史版本</span>
+          </div>
+          <ul>
+            <li>开始支持非高三校平台。</li>
+            <li>改善新学期表格中置顶单元格的兼容处理。</li>
+          </ul>
+        </div>
+        <div class="changelog-item changelog-muted">
+          <div class="changelog-head">
+            <strong>V-1.9.4 之前</strong>
+            <span class="changelog-date">历史版本</span>
+          </div>
+          <ul>
+            <li>不支持非高三校平台。</li>
+            <li>处理新学期表格前需手动删除置顶单元格。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="modal-hint">下载安装包后，建议先阅读“使用说明”与“免责声明”再开始处理文件。</p>
+    </div>
+  </div>
+
+  <!-- 完整免责声明 -->
+  <div class="modal" id="modal-disclaimer" role="dialog" aria-modal="true" aria-labelledby="modalDisclaimerTitle" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel modal-panel-wide modal-scroll">
+      <button class="modal-close" type="button" data-modal-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <span class="eyebrow">DISCLAIMER</span>
+      <h2 id="modalDisclaimerTitle">免责声明</h2>
+      <div class="legal">
+        <p>请您在使用本软件（集成处理系统）前，仔细阅读以下条款。一旦点击“同意”或继续使用，即视为您已理解并接受全部内容。</p>
+
+        <h3>一、软件性质</h3>
+        <ol>
+          <li>本软件为免费、非商业性的辅助工具，仅供个人学习参考使用。</li>
+          <li>本软件按“原样”提供，不提供任何明示或暗示的保证，包括但不限于对适销性、特定用途适用性、准确性、无病毒或无错误的保证。</li>
+          <li>开发者保留随时更新、修改或停止维护本软件的权利，恕不另行通知。</li>
+        </ol>
+
+        <h3>二、使用风险</h3>
+        <ol>
+          <li>您理解并同意：使用本软件的全部风险由您自行承担。</li>
+          <li>因使用或无法使用本软件而导致的任何直接、间接、偶然、特殊或后果性损失（包括但不限于数据丢失、文件损坏、工作延误、成绩或评价信息错误等），开发者不承担任何责任。</li>
+          <li>请务必在操作前自行备份原始 Excel、Word 及生成文件，避免因误操作造成不可恢复的数据丢失。</li>
+        </ol>
+
+        <h3>三、数据与隐私</h3>
+        <ol>
+          <li>本软件仅在本地运行，不会主动上传、收集或向第三方传输您的任何数据。</li>
+          <li>您应确保所处理的数据（如学生姓名、班级、活动记录、综合素质评价等）来源合法，并遵守学校规定及《个人信息保护法》等相关法律法规。</li>
+          <li>因您不当使用、泄露或非法处理数据所产生的一切后果，由您自行承担。</li>
+        </ol>
+
+        <h3>四、禁止事项</h3>
+        <ol>
+          <li>严禁将本软件用于任何商业用途、牟利行为或二次分发。</li>
+          <li>严禁使用本软件处理非校平台导出的数据，或用于伪造、篡改综合素质评价等违规用途。</li>
+          <li>严禁删除、修改软件依赖文件（如 logo.ico、材料.docx、manual.txt 等）后仍强行运行。</li>
+          <li>严禁在无写入权限的目录下运行，或同时运行多个实例导致文件冲突。</li>
+        </ol>
+
+        <h3>五、责任限制</h3>
+        <ol>
+          <li>开发者已尽力保证软件功能正常，但不对因软件缺陷、兼容性问题、系统环境差异等造成的后果负责。</li>
+          <li>若您不同意本声明任何内容，请立即停止使用本软件。</li>
+        </ol>
+
+        <h3>六、其他</h3>
+        <ol>
+          <li>本声明的最终解释权归开发者所有。</li>
+          <li>如有疑问，可联系开发者邮箱：<a href="mailto:gyqx-33@qq.com">gyqx-33@qq.com</a>。</li>
+        </ol>
+
+        <p class="legal-meta">版本：<span data-version>V-2.0</span> · 开发者：By-Sinc_33</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">当前浏览器已禁用 JavaScript。页面内容仍可阅读，但下载入口与部分交互可能无法使用。</div>
+  </noscript>
+</body>
+</html>
