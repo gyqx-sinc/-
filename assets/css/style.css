@@ -1404,8 +1404,8 @@ code {
 }
 
 .dl-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 11px;
 }
 
@@ -1515,6 +1515,47 @@ code {
   font-size: 0.8rem;
   line-height: 1.75;
   color: #98a6b9;
+}
+
+/* GitHub 下载路径 */
+.dl-source {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: #8492a6;
+}
+
+.dl-source-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.dl-source-label svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+.dl-source a {
+  color: #6ee7b7;
+  overflow-wrap: anywhere;
+  transition: color 0.2s var(--ease);
+}
+
+.dl-source a:hover {
+  color: #a7f3d0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .dl-checksum {
@@ -2329,6 +2370,18 @@ code {
   color: var(--ink);
 }
 
+.changelog-group {
+  margin: 14px 0 7px;
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+}
+
+.changelog-group:first-of-type {
+  margin-top: 0;
+}
+
 .changelog-date {
   padding: 3px 9px;
   border-radius: 999px;
@@ -2358,9 +2411,22 @@ code {
   background: #34d399;
 }
 
+.changelog-item:last-child {
+  margin-bottom: 0;
+}
+
 .changelog-muted {
-  opacity: 0.62;
-  margin-bottom: 4px;
+  margin-bottom: 20px;
+  border-left-color: #e4e7ec;
+}
+
+.changelog-muted .changelog-head strong {
+  color: var(--slate);
+}
+
+.changelog-muted .changelog-date {
+  background: #f2f4f7;
+  color: var(--muted);
 }
 
 .legal {
@@ -2916,6 +2982,10 @@ code {
 
   .dl-actions .btn {
     width: 100%;
+  }
+
+  .dl-actions {
+    grid-template-columns: 1fr;
   }
 
   .btn-download {

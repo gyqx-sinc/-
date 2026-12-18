@@ -24,6 +24,11 @@ window.SITE_CONFIG = {
     url: "https://pd.qq.com/s/17kjogy4k"
   },
 
+  // GitHub 仓库 / 下载入口（页面中所有 data-github-link 链接会统一使用这个地址）
+  github: {
+    url: "https://github.com/gyqx-sinc/address-file-system"
+  },
+
   // 下载配置
   download: {
     enabled: true, // 改为 true 后按钮变为真实下载

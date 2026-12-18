@@ -13,6 +13,9 @@
     qqChannel: {
       url: "https://pd.qq.com/s/17kjogy4k"
     },
+    github: {
+      url: "https://github.com/gyqx-sinc/address-file-system"
+    },
     download: {
       enabled: false,
       url: "",
@@ -27,6 +30,7 @@
   var config = Object.assign({}, DEFAULT_CONFIG, window.SITE_CONFIG || {});
   config.download = Object.assign({}, DEFAULT_CONFIG.download, config.download || {});
   config.qqChannel = Object.assign({}, DEFAULT_CONFIG.qqChannel, config.qqChannel || {});
+  config.github = Object.assign({}, DEFAULT_CONFIG.github, config.github || {});
 
   var $ = function (selector, scope) {
     return (scope || document).querySelector(selector);
@@ -56,6 +60,11 @@
     var qqUrl = config.qqChannel.url || DEFAULT_CONFIG.qqChannel.url;
     $$("[data-qq-link]").forEach(function (el) {
       el.setAttribute("href", qqUrl);
+    });
+
+    var githubUrl = config.github.url || DEFAULT_CONFIG.github.url;
+    $$("[data-github-link]").forEach(function (el) {
+      el.setAttribute("href", githubUrl);
     });
 
     var extractCode = config.download.extractCode || "dq76";
