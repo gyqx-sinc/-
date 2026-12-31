@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   version: "V-2.0",
   versionTag: "Version-2.0",
   developer: "By-Sinc_33",
-  contactEmail: "gyqx-33@qq.com",
+  contactEmail: "sinc-studio@gyqx-sinc.us.ci",
 
   // QQ 频道入口（导航、下载区、页脚、弹层中的链接会统一使用这个地址）
   qqChannel: {
@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
     url: "https://www.alipan.com/s/r9QjmsdQsEr", // 安装包相对路径
     fileName: "集成处理系统_V2.0.zip", // 下载时保存的文件名
     releaseDate: "2026-09-30", // 例："2026-11-20"；留空显示“待公布”
-    fileSize: "87.7MB", // 例："48.6 MB"；留空显示“以实际为准”
+    fileSize: "41.2MB", // 例："48.6 MB"；留空显示“以实际为准”
     extractCode: "dq76", // 网盘提取码，页面上可一键复制
     sha256: "" // 可选：安装包 SHA-256 校验值
   }

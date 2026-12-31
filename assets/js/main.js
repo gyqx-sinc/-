@@ -9,7 +9,7 @@
     version: "V-2.0",
     versionTag: "Version-2.0",
     developer: "By-Sinc_33",
-    contactEmail: "gyqx-33@qq.com",
+    contactEmail: "sinc-studio@gyqx-sinc.us.ci",
     qqChannel: {
       url: "https://pd.qq.com/s/17kjogy4k"
     },
