@@ -29,6 +29,11 @@ window.SITE_CONFIG = {
     url: "https://github.com/gyqx-sinc/address-file-system"
   },
 
+  // 网页版便捷处理系统入口（点击后先弹出更新说明，确认后再在新窗口打开）
+  webApp: {
+    url: "https://gyqx-sinc.github.io/convenient-web-processing-system/"
+  },
+
   // 下载配置
   download: {
     enabled: true, // 改为 true 后按钮变为真实下载

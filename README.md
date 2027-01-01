@@ -26,7 +26,7 @@ npx serve .
 ├─ assets/
 │  ├─ css/style.css         # 视觉样式与响应式布局
 │  ├─ js/
-│  │  ├─ site-config.js     # 站点配置（版本、下载、GitHub、QQ 频道、提取码）★ 主要改这里
+│  │  ├─ site-config.js     # 站点配置（版本、下载、GitHub、网页版、QQ 频道、提取码）★ 主要改这里
 │  │  └─ main.js            # 交互逻辑
 │  └─ img/
 │     ├─ logo.svg           # 站点 Logo / 图标
@@ -74,6 +74,13 @@ download: {
 
 修改 `github.url` 即可全站同步；GitHub 链接均在新窗口打开，并带有 `rel="noopener noreferrer"`。
 
+## 网页版便捷处理系统入口
+
+- 网页版地址：<https://gyqx-sinc.github.io/convenient-web-processing-system/>
+- 下载区下方提供独立入口卡片，FAQ、关于卡片与页脚也有入口。
+- 页面已明确说明：该网站**随缘更新，也可能不再更新**，功能与桌面版不一定同步。
+- 所有入口链接使用 `data-webapp-link`，地址统一读取 `site-config.js` 中的 `webApp.url`。点击后由 `main.js` 拦截并打开 `#modal-webapp` 提示弹窗；只有点击弹窗内的「继续访问网页版」（`data-webapp-go`）才会在新窗口打开目标网站。
+
 ## QQ 频道与提取码
 
 - QQ 频道地址：<https://pd.qq.com/s/17kjogy4k>
@@ -92,7 +99,10 @@ download: {
 - 完整免责声明：`index.html` 中的 `#modal-disclaimer`（内容整理自程序内免责声明）。
 - 联系方式：`site-config.js` 的 `contactEmail`，以及页面中的 `mailto:` 链接。
 - QQ 频道：`site-config.js` 的 `qqChannel.url`，页面中所有 `data-qq-link` 链接会自动同步。
+- 网页版入口：`site-config.js` 的 `webApp.url`，页面中所有 `data-webapp-link` 链接会自动同步；更新说明文案位于 `index.html` 的 `#webapp` 与 `#modal-webapp`。
 - 提取码：`site-config.js` 的 `download.extractCode`，页面中所有 `data-extract-code` 会自动同步。
+
+> 修改 CSS 或 JS 后，请同步修改 `index.html` 中对应的 `?v=...` 版本参数，避免浏览器继续使用旧缓存。
 
 ## 上线建议
 

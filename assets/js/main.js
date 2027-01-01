@@ -16,6 +16,9 @@
     github: {
       url: "https://github.com/gyqx-sinc/address-file-system"
     },
+    webApp: {
+      url: "https://gyqx-sinc.github.io/convenient-web-processing-system/"
+    },
     download: {
       enabled: false,
       url: "",
@@ -31,6 +34,7 @@
   config.download = Object.assign({}, DEFAULT_CONFIG.download, config.download || {});
   config.qqChannel = Object.assign({}, DEFAULT_CONFIG.qqChannel, config.qqChannel || {});
   config.github = Object.assign({}, DEFAULT_CONFIG.github, config.github || {});
+  config.webApp = Object.assign({}, DEFAULT_CONFIG.webApp, config.webApp || {});
 
   var $ = function (selector, scope) {
     return (scope || document).querySelector(selector);
@@ -65,6 +69,11 @@
     var githubUrl = config.github.url || DEFAULT_CONFIG.github.url;
     $$("[data-github-link]").forEach(function (el) {
       el.setAttribute("href", githubUrl);
+    });
+
+    var webAppUrl = config.webApp.url || DEFAULT_CONFIG.webApp.url;
+    $$("[data-webapp-link], [data-webapp-go]").forEach(function (el) {
+      el.setAttribute("href", webAppUrl);
     });
 
     var extractCode = config.download.extractCode || "dq76";
@@ -307,6 +316,14 @@
       if (config.download.enabled && config.download.url) return;
       event.preventDefault();
       openModal("download", btn);
+    });
+  });
+
+  /* ---------------- 网页版入口：点击先弹更新提示 ---------------- */
+  $$("[data-webapp-link]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      openModal("webapp", link);
     });
   });
 
